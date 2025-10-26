@@ -5,6 +5,8 @@
 Twittering-mode is an Emacs major mode for Twitter. You can check
 timelines, tweet, mark posts as favorites and so on with Emacs.
 
+[![](http://twitter-badges.s3.amazonaws.com/follow_me-a.png)](http://www.twitter.com/twmode)
+
 ## Screenshot
 
 ![](./images/screen-user.png)
@@ -13,10 +15,8 @@ and [more](./screenshot.html)
 
 ## Download
 
-Currently there's no stable release, but it does **not** mean
-twittering-mode is unstable for practical usage.
-
-* [twittering-mode.el](http://github.com/hayamiz/twittering-mode/raw/master/twittering-mode.el) (development version)
+* Latest release (2010/6/5): [twittering-mode-1.0.0](http://sourceforge.net/projects/twmode/files/)
+* Development version: [GitHub repository](http://github.com/hayamiz/twittering-mode/)
 
 See the [history](http://github.com/hayamiz/twittering-mode/commits/master/twittering-mode.el).
 
